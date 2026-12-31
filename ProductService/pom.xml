@@ -11,6 +11,10 @@
 	<groupId>com.ecommerce</groupId>
 	<artifactId>ProductService</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<packaging>pom</packaging>
+	<modules>
+		<module>model</module>
+	</modules>
 	<name/>
 	<description/>
 	<url/>
